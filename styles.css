@@ -1,0 +1,110 @@
+body {
+    background-image: url(images/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.supBody {
+    width: 500px;
+    height: 450px;
+    border-radius: 34px;
+
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.insideTxt {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #f2f2f2;
+}
+
+h3 {
+    font-size: 30px;
+    text-shadow: 0 0 6px black;
+}
+
+.inputFe,
+.inputFp {
+    display: flex;
+    border: 1px solid white;
+    height: 40px;
+    margin: 60px 70px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.inputFe:hover,
+.inputFp:hover {
+    transform: scale(1.1);
+}
+
+.icon {
+    display: flex;
+    width: 24px;
+    color: #f2f2f2;
+    align-items: center;
+    padding: 0 10px;
+    border-right: 1px solid white;
+}
+
+.inputF {
+    margin: 5px 10px;
+    width: 90%;
+    background:none;
+    border: none;
+    color: #f2f2f2;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.inputF:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.inputF::placeholder {
+    font-style: italic;
+    color: #a8a8a8;
+}
+
+.enterInput {
+    display: flex;
+    justify-content: center;
+}
+
+.enterArrow {
+    width: 40px;
+}
+
+.enterBtn {
+    width: 50px;
+    height: 50px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.fpLink {
+    margin-top: 40px;
+}
+
+.forgotLT::after {
+    content: " →";
+}
+
+a {
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+a:hover {
+    margin-left: 5px;
+    text-decoration: underline;
+}
